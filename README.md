@@ -1,30 +1,20 @@
 ✨ Fitur
-Tampilan Cuaca Saat Ini: Suhu, kelembaban, kecepatan angin, dan suhu "terasa seperti"
-
-Perkiraan 5 Hari: Prediksi cuaca harian dengan suhu minimum/maksimum
-
-Pencarian Interaktif: Pencarian kota dengan saran auto-complete
-
-Kota Favorit: Simpan dan akses cepat lokasi pilihan
-
-Konversi Satuan: Beralih antara Celsius dan Fahrenheit
-
-Mode Gelap/Terang: Pergantian tema yang mulus dengan efek glassmorphism
-
-Update Real-time: Pembaruan otomatis setiap 5 menit
-
-Desain Responsif: Berfungsi optimal di semua perangkat
+~Tampilan Cuaca Saat Ini: Suhu, kelembaban, kecepatan angin, dan suhu "terasa seperti"
+~Perkiraan 5 Hari: Prediksi cuaca harian dengan suhu minimum/maksimum
+~Pencarian Interaktif: Pencarian kota dengan saran auto-complete
+~Kota Favorit: Simpan dan akses cepat lokasi pilihan
+~Konversi Satuan: Beralih antara Celsius dan Fahrenheit
+~Mode Gelap/Terang: Pergantian tema yang mulus dengan efek glassmorphism
+~Update Real-time: Pembaruan otomatis setiap 5 menit
+~Desain Responsif: Berfungsi optimal di semua perangkat
 
 🛠️ Dibuat Dengan
-HTML5, CSS3, JavaScript
+~HTML5, CSS3, JavaScript
+~Tailwind CSS untuk styling
+~Chart.js untuk grafik suhu
+~Ikon Font Awesome
+~API pakai OpenWeatherMap
 
-Tailwind CSS untuk styling
-
-Chart.js untuk grafik suhu
-
-Ikon Font Awesome
-
-API OpenWeatherMap
 LIGHT MODE
 <img width="952" height="485" alt="image" src="https://github.com/user-attachments/assets/2e176f59-90d8-4cb1-9770-677f3943858d" />
 
